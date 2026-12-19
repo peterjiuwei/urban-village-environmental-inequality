@@ -1,0 +1,17 @@
+numpy
+pandas
+scipy
+matplotlib
+openpyxl
+Pillow
+PyMuPDF
+geopandas
+pyogrio
+pyproj
+pyshp
+geopy
+requests
+earthengine-api
+shapely
+google-auth
+urllib3
