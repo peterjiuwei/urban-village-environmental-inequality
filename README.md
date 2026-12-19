@@ -1,6 +1,8 @@
-# Data documentation
+# Urban Village Environmental Inequality: Code and Data
 
-All seven workbooks are included unchanged for local review. Copying does not authorize public release. See `../Pending_permissions.md` before uploading. The descriptions below identify the files and their fields.
+This repository contains the code used for data processing, statistical analyses and figure generation, together with seven processed data workbooks supporting our study of environmental inequalities between urban villages and residential quarters in China.
+
+The table below describes the processed data files. See CODE_MAP.md for documentation of the analysis scripts and their relationships to the figures. Some workflows require external datasets and computing environments.
 
 | Workbook | Manuscript item | Fields |
 |---|---|---|
